@@ -2,7 +2,9 @@
 
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
-lib.ssMetadata = [];
+lib.ssMetadata = [
+		{name:"728x250_atlas_1", frames: [[0,0,1280,418],[0,420,1280,418],[0,840,1280,418],[0,1260,1280,418],[0,1680,1280,418]]}
+];
 
 
 (lib.AnMovieClip = function(){
@@ -25,134 +27,39 @@ lib.ssMetadata = [];
 
 
 
-(lib.gold = function() {
-	this.initialize(img.gold);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+(lib.BetterLogo = function() {
+	this.initialize(ss["728x250_atlas_1"]);
+	this.gotoAndStop(0);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0000s_0000_ShopNow = function() {
-	this.initialize(img.RogersandHolland_0000s_0000s_0000_ShopNow);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.PutnamSet3_0002s_0000_PUTNAMCOUNTYNY = function() {
+	this.initialize(ss["728x250_atlas_1"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0000s_0001_Rectangle1 = function() {
-	this.initialize(img.RogersandHolland_0000s_0000s_0001_Rectangle1);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.PutnamSet3_0002s_0000s_0000_STAYPLAYEXPLORE = function() {
+	this.initialize(ss["728x250_atlas_1"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0001_Rectangle2 = function() {
-	this.initialize(img.RogersandHolland_0000s_0001_Rectangle2);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
+
+(lib.PutnamSet3_0002s_0000s_0001_Rectangle1 = function() {
+	this.initialize(ss["728x250_atlas_1"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
 
 
-(lib.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be = function() {
-	this.initialize(img.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
 
+(lib.PutnamSet3_0002s_0003_ChatGPTImageMay8202601_32_45PM = function() {
+	this.initialize(ss["728x250_atlas_1"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
 
-(lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop = function() {
-	this.initialize(img.RogersandHolland_0000s_0005_fallpromoHPHerodesktop);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.RogersandHolland_0001s_0000_Layer7 = function() {
-	this.initialize(img.RogersandHolland_0001s_0000_Layer7);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.RogersandHolland_0001s_0006_ExactlyWhatYouNeed = function() {
-	this.initialize(img.RogersandHolland_0001s_0006_ExactlyWhatYouNeed);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter = function() {
-	this.initialize(img.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind = function() {
-	this.initialize(img.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.Symbol9 = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0000s_0000_ShopNow();
-	this.instance.setTransform(0,0,0.5981,0.5981);
-
-	this.instance_1 = new lib.RogersandHolland_0000s_0000s_0001_Rectangle1();
-	this.instance_1.setTransform(0,0,0.5981,0.5981);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
-
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,765.6,250);
-
-
-(lib.Symbol6 = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0001_Rectangle2();
-
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
-
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
-
-
-(lib.Symbol5 = function(mode,startPosition,loop,reversed) {
-if (loop == null) { loop = true; }
-if (reversed == null) { reversed = false; }
-	var props = new Object();
-	props.mode = mode;
-	props.startPosition = startPosition;
-	props.labels = {};
-	props.loop = loop;
-	props.reversed = reversed;
-	cjs.MovieClip.apply(this,[props]);
-
-	// Layer_1
-	this.instance = new lib.RogersandHolland_0000s_0005_fallpromoHPHerodesktop();
-
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
-
-	this._renderFirstFrame();
-
-}).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
 
 
 (lib.Symbol2 = function(mode,startPosition,loop,reversed) {
@@ -167,15 +74,14 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0006_ExactlyWhatYouNeed();
-	this.instance.setTransform(73,0,0.5981,0.5981);
+	this.instance = new lib.PutnamSet3_0002s_0000_PUTNAMCOUNTYNY();
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(73,0,765.6,250);
+p.nominalBounds = new cjs.Rectangle(0,0,1280,418);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -190,15 +96,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind();
-	this.instance.setTransform(-22,0,0.5981,0.5981);
+	this.instance = new lib.PutnamSet3_0002s_0000s_0000_STAYPLAYEXPLORE();
+	this.instance.setTransform(0,22,0.5687,0.5688);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-22,0,765.6,250);
+p.nominalBounds = new cjs.Rectangle(0,22,728,237.8);
 
 
 // stage content:
@@ -213,85 +119,120 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_7
-	this.instance = new lib.RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be();
-	this.instance.setTransform(-8,13,0.568,0.5679);
+	// Layer_5
+	this.instance = new lib.Symbol2("synched",0);
+	this.instance.setTransform(364.05,135.15,0.5687,0.5686,0,0,0,640.1,209);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(240));
 
-	// Layer_11
-	this.instance_1 = new lib.Symbol9("synched",0);
-	this.instance_1.setTransform(128.85,232,0.1304,0.1304,0,0,0,210.8,356.9);
-	this.instance_1.alpha = 0;
-	this.instance_1._off = true;
+	// Layer_6 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	var mask_graphics_0 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_1 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_2 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_3 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_4 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_5 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_6 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_7 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_8 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_9 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_10 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_11 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_12 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_13 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_14 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_15 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_16 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_17 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_18 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_19 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_20 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_36 = new cjs.Graphics().p("A5dL4IAA3vMAy7AAAIAAXvg");
+	var mask_graphics_37 = new cjs.Graphics().p("A7nL4IAA3vMA3PAAAIAAXvg");
+	var mask_graphics_38 = new cjs.Graphics().p("A9fL4IAA3vMA6/AAAIAAXvg");
+	var mask_graphics_39 = new cjs.Graphics().p("A/HL4IAA3vMA+PAAAIAAXvg");
+	var mask_graphics_40 = new cjs.Graphics().p("EgghAL4IAA3vMBBDAAAIAAXvg");
+	var mask_graphics_41 = new cjs.Graphics().p("EghsAL4IAA3vMBDZAAAIAAXvg");
+	var mask_graphics_42 = new cjs.Graphics().p("EgirAL4IAA3vMBFXAAAIAAXvg");
+	var mask_graphics_43 = new cjs.Graphics().p("EgjfAL4IAA3vMBG/AAAIAAXvg");
+	var mask_graphics_44 = new cjs.Graphics().p("EgkIAL4IAA3vMBIRAAAIAAXvg");
+	var mask_graphics_45 = new cjs.Graphics().p("EgkoAL4IAA3vMBJRAAAIAAXvg");
+	var mask_graphics_46 = new cjs.Graphics().p("EglBAL4IAA3vMBKDAAAIAAXvg");
+	var mask_graphics_47 = new cjs.Graphics().p("EglSAL4IAA3vMBKlAAAIAAXvg");
+	var mask_graphics_48 = new cjs.Graphics().p("EgleAL4IAA3vMBK9AAAIAAXvg");
+	var mask_graphics_49 = new cjs.Graphics().p("EgllAL4IAA3vMBLLAAAIAAXvg");
+	var mask_graphics_50 = new cjs.Graphics().p("EgloAL4IAA3vMBLRAAAIAAXvg");
+	var mask_graphics_51 = new cjs.Graphics().p("EglqAL4IAA3vMBLVAAAIAAXvg");
+	var mask_graphics_52 = new cjs.Graphics().p("EglqAL4IAA3vMBLVAAAIAAXvg");
+	var mask_graphics_70 = new cjs.Graphics().p("EgoeAL4IAA3vMBQ9AAAIAAXvg");
+	var mask_graphics_71 = new cjs.Graphics().p("EgqnAL4IAA3vMBVPAAAIAAXvg");
+	var mask_graphics_72 = new cjs.Graphics().p("EgsjAL4IAA3vMBZHAAAIAAXvg");
+	var mask_graphics_73 = new cjs.Graphics().p("EguQAL4IAA3vMBchAAAIAAXvg");
+	var mask_graphics_74 = new cjs.Graphics().p("EgvxAL4IAA3vMBfjAAAIAAXvg");
+	var mask_graphics_75 = new cjs.Graphics().p("EgxGAL4IAA3vMBiNAAAIAAXvg");
+	var mask_graphics_76 = new cjs.Graphics().p("EgyPAL4IAA3vMBkfAAAIAAXvg");
+	var mask_graphics_77 = new cjs.Graphics().p("EgzOAL4IAA3vMBmdAAAIAAXvg");
+	var mask_graphics_78 = new cjs.Graphics().p("Eg0DAL4IAA3vMBoHAAAIAAXvg");
+	var mask_graphics_79 = new cjs.Graphics().p("Eg0wAL4IAA3vMBphAAAIAAXvg");
+	var mask_graphics_80 = new cjs.Graphics().p("Eg1UAL4IAA3vMBqpAAAIAAXvg");
+	var mask_graphics_81 = new cjs.Graphics().p("Eg1xAL4IAA3vMBrjAAAIAAXvg");
+	var mask_graphics_82 = new cjs.Graphics().p("Eg2IAL4IAA3vMBsRAAAIAAXvg");
+	var mask_graphics_83 = new cjs.Graphics().p("Eg2ZAL4IAA3vMBszAAAIAAXvg");
+	var mask_graphics_84 = new cjs.Graphics().p("Eg2lAL4IAA3vMBtLAAAIAAXvg");
+	var mask_graphics_85 = new cjs.Graphics().p("Eg2tAL4IAA3vMBtbAAAIAAXvg");
+	var mask_graphics_86 = new cjs.Graphics().p("Eg2yAL4IAA3vMBtlAAAIAAXvg");
+	var mask_graphics_87 = new cjs.Graphics().p("Eg21AL4IAA3vMBtrAAAIAAXvg");
+	var mask_graphics_88 = new cjs.Graphics().p("Eg22AL4IAA3vMBttAAAIAAXvg");
+	var mask_graphics_89 = new cjs.Graphics().p("Eg22AL4IAA3vMBttAAAIAAXvg");
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(89).to({_off:false},0).to({regX:210.9,regY:357.1,scaleX:1,scaleY:1,x:210.9,y:357.1,alpha:1},17,cjs.Ease.backOut).wait(134));
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:mask_graphics_0,x:-141.0098,y:174.0002}).wait(1).to({graphics:mask_graphics_1,x:-114.7527,y:173.9642}).wait(1).to({graphics:mask_graphics_2,x:-91.1187,y:173.9322}).wait(1).to({graphics:mask_graphics_3,x:-69.9701,y:173.9039}).wait(1).to({graphics:mask_graphics_4,x:-51.169,y:173.8778}).wait(1).to({graphics:mask_graphics_5,x:-34.5771,y:173.8553}).wait(1).to({graphics:mask_graphics_6,x:-20.0561,y:173.8355}).wait(1).to({graphics:mask_graphics_7,x:-7.4682,y:173.8184}).wait(1).to({graphics:mask_graphics_8,x:3.3246,y:173.804}).wait(1).to({graphics:mask_graphics_9,x:12.4605,y:173.7914}).wait(1).to({graphics:mask_graphics_10,x:20.0776,y:173.7815}).wait(1).to({graphics:mask_graphics_11,x:26.3138,y:173.7725}).wait(1).to({graphics:mask_graphics_12,x:31.3079,y:173.7662}).wait(1).to({graphics:mask_graphics_13,x:35.1968,y:173.7608}).wait(1).to({graphics:mask_graphics_14,x:38.1195,y:173.7567}).wait(1).to({graphics:mask_graphics_15,x:40.2134,y:173.7536}).wait(1).to({graphics:mask_graphics_16,x:41.6174,y:173.7518}).wait(1).to({graphics:mask_graphics_17,x:42.4687,y:173.7509}).wait(1).to({graphics:mask_graphics_18,x:42.9062,y:173.75}).wait(1).to({graphics:mask_graphics_19,x:43.0673,y:173.75}).wait(1).to({graphics:mask_graphics_20,x:43.0902,y:173.75}).wait(16).to({graphics:mask_graphics_36,x:41.0899,y:174.0002}).wait(1).to({graphics:mask_graphics_37,x:59.7573,y:174.0002}).wait(1).to({graphics:mask_graphics_38,x:76.0946,y:174.0002}).wait(1).to({graphics:mask_graphics_39,x:90.2574,y:174.0002}).wait(1).to({graphics:mask_graphics_40,x:102.4002,y:174.0002}).wait(1).to({graphics:mask_graphics_41,x:112.6791,y:174.0002}).wait(1).to({graphics:mask_graphics_42,x:121.2489,y:174.0002}).wait(1).to({graphics:mask_graphics_43,x:128.2653,y:174.0002}).wait(1).to({graphics:mask_graphics_44,x:133.884,y:174.0002}).wait(1).to({graphics:mask_graphics_45,x:138.2594,y:174.0002}).wait(1).to({graphics:mask_graphics_46,x:141.548,y:174.0002}).wait(1).to({graphics:mask_graphics_47,x:143.9037,y:174.0002}).wait(1).to({graphics:mask_graphics_48,x:145.4832,y:174.0002}).wait(1).to({graphics:mask_graphics_49,x:146.4408,y:174.0002}).wait(1).to({graphics:mask_graphics_50,x:146.9331,y:174.0002}).wait(1).to({graphics:mask_graphics_51,x:147.1144,y:174.0002}).wait(1).to({graphics:mask_graphics_52,x:147.1199,y:174.0002}).wait(18).to({graphics:mask_graphics_70,x:129.0073,y:174.0002}).wait(1).to({graphics:mask_graphics_71,x:163.7303,y:174.0074}).wait(1).to({graphics:mask_graphics_72,x:194.8023,y:174.0146}).wait(1).to({graphics:mask_graphics_73,x:222.4255,y:174.02}).wait(1).to({graphics:mask_graphics_74,x:246.8034,y:174.0254}).wait(1).to({graphics:mask_graphics_75,x:268.1375,y:174.0299}).wait(1).to({graphics:mask_graphics_76,x:286.6315,y:174.0344}).wait(1).to({graphics:mask_graphics_77,x:302.4891,y:174.0371}).wait(1).to({graphics:mask_graphics_78,x:315.9117,y:174.0407}).wait(1).to({graphics:mask_graphics_79,x:327.1032,y:174.0425}).wait(1).to({graphics:mask_graphics_80,x:336.2657,y:174.0447}).wait(1).to({graphics:mask_graphics_81,x:343.6024,y:174.0461}).wait(1).to({graphics:mask_graphics_82,x:349.3166,y:174.0479}).wait(1).to({graphics:mask_graphics_83,x:353.6105,y:174.0488}).wait(1).to({graphics:mask_graphics_84,x:356.6871,y:174.0488}).wait(1).to({graphics:mask_graphics_85,x:358.7495,y:174.0497}).wait(1).to({graphics:mask_graphics_86,x:360.0009,y:174.0497}).wait(1).to({graphics:mask_graphics_87,x:360.6431,y:174.0497}).wait(1).to({graphics:mask_graphics_88,x:360.8798,y:174.0497}).wait(1).to({graphics:mask_graphics_89,x:360.8843,y:174.0002}).wait(151));
 
-	// Layer_8
-	this.instance_2 = new lib.Symbol6("synched",0);
-	this.instance_2.setTransform(369.85,125,0.5981,0.5981,0,0,0,640.1,209);
+	// Layer_4
+	this.instance_1 = new lib.Symbol1("synched",0);
+	this.instance_1.setTransform(640,203,1,1,0,0,0,640,209);
+
+	var maskedShapeInstanceList = [this.instance_1];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(240));
+
+	// Layer_3
+	this.instance_2 = new lib.PutnamSet3_0002s_0000s_0001_Rectangle1();
+	this.instance_2.setTransform(0,16,0.5688,0.5688);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(240));
 
-	// Layer_6
-	this.instance_3 = new lib.Symbol5("synched",0);
-	this.instance_3.setTransform(369.85,125,0.5981,0.5981,0,0,0,640.1,209);
+	// Layer_2
+	this.instance_3 = new lib.BetterLogo();
+	this.instance_3.setTransform(-16,0,0.5981,0.5981);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(240));
 
-	// Layer_4
-	this.instance_4 = new lib.RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter();
-	this.instance_4.setTransform(-38,0,0.5981,0.5981);
-
-	this.instance_5 = new lib.RogersandHolland_0001s_0000_Layer7();
-	this.instance_5.setTransform(-38,0,0.5981,0.5981);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_5},{t:this.instance_4}]}).wait(240));
-
-	// Layer_5
-	this.instance_6 = new lib.Symbol2("synched",0);
-	this.instance_6.setTransform(449.8,170.45,0.2404,0.2031,0,0,0,640,209);
-	this.instance_6.alpha = 0;
-	this.instance_6._off = true;
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(39).to({_off:false},0).to({scaleX:1,scaleY:1,x:544,y:209,alpha:1},20,cjs.Ease.cubicOut).wait(181));
-
-	// Layer_2
-	this.instance_7 = new lib.Symbol1("synched",0);
-	this.instance_7.setTransform(640,249,1,1,0,0,0,640,209);
-	this.instance_7.alpha = 0;
-
-	this.timeline.addTween(cjs.Tween.get(this.instance_7).to({y:209,alpha:1},20,cjs.Ease.cubicOut).wait(220));
-
 	// Layer_1
-	this.instance_8 = new lib.gold();
-	this.instance_8.setTransform(0,0,0.5981,0.5981);
+	this.instance_4 = new lib.PutnamSet3_0002s_0003_ChatGPTImageMay8202601_32_45PM();
+	this.instance_4.setTransform(-12,0,0.598,0.5981);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_8).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(326,106.8,496,183.2);
+p.nominalBounds = new cjs.Rectangle(348,125,405.5,129);
 // library properties:
 lib.properties = {
-	id: 'A226A0B252274A57A01145FEF9BEF44D',
+	id: 'D9565EBEFCDA49889297F34BA67F2A1C',
 	width: 728,
 	height: 250,
 	fps: 30,
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/gold.jpg", id:"gold"},
-		{src:"images/RogersandHolland_0000s_0000s_0000_ShopNow.png", id:"RogersandHolland_0000s_0000s_0000_ShopNow"},
-		{src:"images/RogersandHolland_0000s_0000s_0001_Rectangle1.png", id:"RogersandHolland_0000s_0000s_0001_Rectangle1"},
-		{src:"images/RogersandHolland_0000s_0001_Rectangle2.png", id:"RogersandHolland_0000s_0001_Rectangle2"},
-		{src:"images/RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be.png", id:"RogersandHolland_0000s_0004_9cdb952fa9a54dd189692d165925a3be"},
-		{src:"images/RogersandHolland_0000s_0005_fallpromoHPHerodesktop.png", id:"RogersandHolland_0000s_0005_fallpromoHPHerodesktop"},
-		{src:"images/RogersandHolland_0001s_0000_Layer7.png", id:"RogersandHolland_0001s_0000_Layer7"},
-		{src:"images/RogersandHolland_0001s_0006_ExactlyWhatYouNeed.png", id:"RogersandHolland_0001s_0006_ExactlyWhatYouNeed"},
-		{src:"images/RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter.png", id:"RogersandHolland_0001s_0007_EndorsedbyCourtneyCroninESPNReporter"},
-		{src:"images/RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind.png", id:"RogersandHolland_0001s_0008_ThisHolidaySeasonLetUsHelpYouFind"}
+		{src:"images/728x250_atlas_1.png", id:"728x250_atlas_1"}
 	],
 	preloads: []
 };
@@ -329,7 +270,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['A226A0B252274A57A01145FEF9BEF44D'] = {
+an.compositions['D9565EBEFCDA49889297F34BA67F2A1C'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
